@@ -1,8 +1,6 @@
 ---
-aliases:
-  - Interactive Walkthrough Summary
-  - Strong internal resonance summary
-title: Strong Internal Resonance in a Nonlinear, Asymmetric Microbeam Resonator
+aliases: ["Interactive Walkthrough Summary", "Strong internal resonance summary"]
+title: "Strong Internal Resonance in a Nonlinear, Asymmetric Microbeam Resonator"
 ---
 Asadi, Yeom & Cho (2021), *Microsystems & Nanoengineering* 7, 9 - summary.
 
